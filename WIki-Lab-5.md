@@ -1,0 +1,1 @@
+The assignment is all about, capturing an image through the app and clarifai API is used to get the details about the image that has been captured.
