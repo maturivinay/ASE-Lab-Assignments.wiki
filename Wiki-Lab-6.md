@@ -12,9 +12,9 @@ If we press the home button on the current page it takes to the home page. The g
 The home page of the application looks as follows.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/4appLogin.JPG)
 #App Text to speech
-https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/5appText.JPG
+![]https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/5appText.JPG
 #App Geo-Location
-https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/6appGeo.JPG
+![]https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/6appGeo.JPG
 
 
 
