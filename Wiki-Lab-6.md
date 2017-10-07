@@ -22,5 +22,9 @@ The geo-location looks as follows in the app
 
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/6appGeo.JPG)
 
+# Unit Testing
+The output of the application has been successful, with the following test cases.
+
+
 
 
