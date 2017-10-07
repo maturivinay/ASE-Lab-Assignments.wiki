@@ -7,17 +7,19 @@ Initially, an homepage is created where we can get an option of choosing any of 
 The Text to speech API has been used for the conversion of speech to text Once we choose the text to speech button, the following page opens where we can enter the text in the field which gives the audio for the text.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/2webText.png)
 # Web Geo-Location page.
-If we press the home button on the current page it takes to the home page. The geo-location button will takes to the page where our current location will be diplayed in the map.
+If we press the home button on the current page it takes to the home page. The geo-location button will take to the page where our current location will be displayed on the map.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/3webLocation.JPG)
 # App Homepage
 The home page of the application looks as follows.
 
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/4appLogin.JPG)
 # App Text to speech
-The text to speech pagee in App looks as follows
+The text to speech page in App looks as follows
+
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/5appText.JPG)
 # App Geo-Location
 The geo-location looks as follows in the app
+
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/6appGeo.JPG)
 
 
