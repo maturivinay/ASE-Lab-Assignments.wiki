@@ -11,10 +11,13 @@ If we press the home button on the current page it takes to the home page. The g
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/3webLocation.JPG)
 # App Homepage
 The home page of the application looks as follows.
+
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/4appLogin.JPG)
 # App Text to speech
+The text to speech pagee in App looks as follows
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/5appText.JPG)
 # App Geo-Location
+The geo-location looks as follows in the app
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/6appGeo.JPG)
 
 
