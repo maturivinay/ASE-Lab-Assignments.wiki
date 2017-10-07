@@ -2,18 +2,19 @@ This assignment is all about, mashing up two applications in IONIC Environment.S
 # Ionic Web Homepage
 Initially, an homepage is created where we can get an option of choosing any of the two applications.The resultant Homepage of web application looks as follows.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/1webHome.png)
-# Text-to-Speech page
+#  Text-to-Speech page
+
 The Text to speech API has been used for the conversion of speech to text Once we choose the text to speech button, the following page opens where we can enter the text in the field which gives the audio for the text.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/2webText.png)
-#Web Geo-Location page.
+# Web Geo-Location page.
 If we press the home button on the current page it takes to the home page. The geo-location button will takes to the page where our current location will be diplayed in the map.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/3webLocation.JPG)
-#App Homepage
+# App Homepage
 The home page of the application looks as follows.
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/4appLogin.JPG)
-#App Text to speech
+# App Text to speech
 ![]https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/5appText.JPG
-#App Geo-Location
+# App Geo-Location
 ![]https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-6/Documentation/6appGeo.JPG
 
 
