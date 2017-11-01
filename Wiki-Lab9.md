@@ -1,5 +1,5 @@
 # AIM
-The aim of this lab is to create a REST service fro CURD operation in MongoDB using Foursquare API.Along with this we can update and delete the data using REST service in MongoDB.
+The aim of this lab is to create a REST service for CURD operation in MongoDB using Foursquare API.
 # MongoDB
 It is the database where the data is stored in form of documents and fields.
 # CURD
