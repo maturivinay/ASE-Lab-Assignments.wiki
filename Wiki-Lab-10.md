@@ -58,7 +58,7 @@ This will generate the Link where the mashup has been deployed.
 
 Clicking on that link will take as to the browser where the application has been deployed. The app looks as follows.
 
-![](![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/final1.png))
+![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/final1.png)
 
 the deployed application name is "**boiling-dawn 14873**"
 
