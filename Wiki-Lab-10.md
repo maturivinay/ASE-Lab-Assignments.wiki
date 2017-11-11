@@ -38,5 +38,32 @@ The Mashup application is connected to the HEROKU using the Login Credentials as
 
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/HerokuLogin.png)
 
+The mashup application will be deployed into cloud using certain commands and the application deploys with success as follows.
+
+### Commands
+* git init
+* git add .
+* heroku login
+* git commit -am "Lab10" 
+
+![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/Heroku%20deployement%20success.png)
+
+The mashup will be deployed by using the final commands
+**Heroku create**
+**git push master**
+
+This will generate the Link where the mashup has been deployed.
+
+![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/HerokuLink.png)
+
+Clicking on that link will take as to the browser where the application has been deployed. The app looks as follows.
+
+![](![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/final1.png))
+
+the deployed application name is "**boiling-dawn 14873**"
+
+The application in the HEROKU looks like follows
+
+![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/final2.png)
 
  
