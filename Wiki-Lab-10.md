@@ -25,6 +25,9 @@ In this application, GOOGLE KNOWLEDGE SERVICE REST application has been used.
 In this way the results are displyed in the smart watch application using Google Knowledge REST service API.
 
 
-#Deployment of NODEJS application in HEROKU
+# Deployment of NODEJS application in HEROKU
 
-##Intially, the   
+**In this application, I have used youtube and google translate API for MASHUP application.**
+
+
+ 
