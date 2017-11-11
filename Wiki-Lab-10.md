@@ -66,4 +66,10 @@ The application in the HEROKU looks like follows
 
 ![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/final2.png)
 
+The deployed application looks as follows.
+
+![](https://github.com/maturivinay/ASE-Lab-Assignments/blob/master/Lab-10/Documentation/Finall3.png)
+
+
+
  
